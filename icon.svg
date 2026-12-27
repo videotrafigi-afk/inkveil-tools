@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Inkveil</title>
+  <defs>
+    <linearGradient id="cobalt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="512" y2="512">
+      <stop stop-color="#4B72FA"/>
+      <stop offset=".5" stop-color="#355BEA"/>
+      <stop offset="1" stop-color="#2644CF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#cobalt)" d="M0 0H512V512H0Z"/>
+  <g fill="none" stroke-width="80" stroke-linecap="round">
+    <path stroke="#FFFFFF" d="M134 156H362M134 368H290"/>
+    <path stroke="#B0F4DF" d="M190 262H390"/>
+  </g>
+</svg>
